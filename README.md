@@ -37,7 +37,6 @@ The project includes frontend features similar to Netflix, such as:
 
 ## ✨ Features
 
-- Responsive Netflix-like interface
 - Modern dark-themed UI
 - Interactive navigation
 - Dynamic content rendering
